@@ -1,0 +1,118 @@
+/* styles.css */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: hsl(282, 27%, 71%);
+  color: #333;
+}
+
+header {
+  background-color: #f8e1e7;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.main-heading {
+  font-family: 'Lilita One', cursive;
+  font-size: 52px;
+  color: #d48ffe;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-align: center;
+  margin-top: 40px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+  background: linear-gradient(to right, #3e1a4c, #cc99ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main-heading:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.hero {
+  background-image: url('banner.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+}
+
+.hero .btn {
+  background-color: #290a41;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.featured {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.about, .contact {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+form input, form textarea {
+  width: 80%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #290a41;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #f8e1e7;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
